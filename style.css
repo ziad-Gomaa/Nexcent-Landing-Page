@@ -497,6 +497,12 @@ ul li a{
     height: auto;
 
 }
+
+
+
+
+
+
 .achievements-section .stat-info h3{
     font-weight: 700;
     font-size: 28px;
@@ -1029,7 +1035,7 @@ ul li a{
     justify-content: center;
 }
 
-
+/* (max-width: 1024px) */
 
 @media (max-width: 1024px) {
     header {
@@ -1067,7 +1073,11 @@ ul li a{
     }
 }
 
-@media (max-width: 480px) {
+
+/* ========================================================
+   2.  (Max-width: 768px)
+   ======================================================== */
+@media (max-width: 768px) {
     header {
         padding: 22px 20px;
     }
@@ -1107,6 +1117,7 @@ ul li a{
         padding: 40px 20px;
     }
 
+    
     .hero-section,
     .pixelgrade-section,
     .achievements-section .achievements-container,
@@ -1115,25 +1126,15 @@ ul li a{
     .commuinty-section .commuinty-cards,
     .marketing-section .marketing-cards,
     .main-footer .footer-container {
-        flex-direction: column !important;
-        align-items: center !important;
-        text-align: center !important;
-        gap: 48px !important;
+        flex-direction: column ;
+        align-items: center ;
+        text-align: center ;
+        gap: 48px ;
         width: 100%;
         max-width: 100%;
     }
 
-    .footer-design-section .design-image,
-    .footer-design-section .design-content {
-        margin-left: 0;
-        width: 100%;
-        max-width: 100%;
-        align-items: center;
-        text-align: center;
-    }
-
-    .hero-section .content,
-    .pixelgrade-section .section-content,
+   
     .testimonial-section .testimonial-content {
         align-items: center;
         text-align: center;
@@ -1142,12 +1143,51 @@ ul li a{
         max-width: 100%;
     }
 
+    .testimonial-section .customer-logos-bar {
+        flex-direction: column ;
+        height: auto;
+        gap: 24px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .testimonial-section .testimonial-content .customer-logos-bar a{
+        margin-top: 24px;
+        display: inline-block;
+    }
+
+    .testimonial-section .logos-group {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        max-width: 100%;
+    }
+
+
+    .testimonial-section .logos-group img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    
+    .footer-design-section .design-image,
+    .footer-design-section .design-content,
+    .hero-section .content,
+    .pixelgrade-section .section-content {
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
     .hero-section .hero-image,
     .pixelgrade-section .section-image,
     .footer-design-section .design-image,
     .testimonial-section .testimonial-image {
         justify-content: center;
         width: 100%;
+        display: flex;
     }
 
     .hero-section .hero-image img,
@@ -1185,24 +1225,40 @@ ul li a{
         grid-template-columns: repeat(2, 1fr);
         justify-content: center;
         row-gap: 32px;
-        column-gap: 32px;
+        column-gap: 16px;
         width: 100%;
     }
 
-    .testimonial-section .customer-logos-bar {
-        flex-direction: column;
-        height: auto;
-        gap: 24px;
-        width: 100%;
+    .achievements-section .stat-item {
+        display: flex;
         align-items: center;
+        gap: 6px ; 
+        max-width: 100% ;
     }
 
-    .testimonial-section .logos-group {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 20px;
-        max-width: 100%;
+    .achievements-section .stat-icon {
+        width: 40px ; 
+        height: 40px ;
+        flex-shrink: 0;
     }
+
+    .achievements-section .stat-icon img,
+    .achievements-section .stat-icon svg {
+        width: 100% ;
+        height: auto ;
+    }
+
+    .achievements-section .stat-info h3 {
+        font-size: 18px; 
+        line-height: 24px ;
+    }
+
+    .achievements-section .stat-info p {
+        font-size: 16px ;
+        line-height: 18px ;
+       
+    }
+
 
     .marketing-section .marketing-cards {
         gap: 110px;
@@ -1237,3 +1293,9 @@ ul li a{
         align-items: center;
     }
 }
+
+
+
+
+
+
